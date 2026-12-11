@@ -10,7 +10,7 @@ https://github.com/freebsd/freebsd-doc
 
 当前 git 版本：
 
-93d98e91f6bfaacd7fae40dd398efe47d44f085b
+0f65a414494c5f9a9ba5b0b2e35482cffb00658a
 
 ## 仓库概览
 
